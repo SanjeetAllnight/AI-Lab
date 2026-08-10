@@ -7,4 +7,4 @@ elif n2<=n1 and n2<=n3:
     smallest = n2
 else:
     smallest = n3
-print("smallest =", smallest)
+print("smallest =",smallest)

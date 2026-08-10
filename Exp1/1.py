@@ -1,16 +1,11 @@
-intValue = 10
-complexValue = 3 + 5j
-floatValue = 12.5
-boolValue = True
-variables = [
-    ("Integer", intValue),
-    ("Complex", complexValue),
-    ("Float", floatValue),
-    ("Boolean", boolValue),
-]
-print("Variable Type Details")
-for name, value in variables:
-    print(f"{name} value: {value}")
-    print(f"Data type: {type(value)}")
-    print(f"Class: {value.__class__}")
-    print()
+a = 10
+b = 10.5
+c = 2 + 3j
+d = True
+e = [1, 2, 3, 4, 5]
+
+print("Integer:", a, "Class:", type(a))
+print("Float:", b, "Class:", type(b))
+print("Complex:", c, "Class:", type(c))
+print("Boolean:", d, "Class:", type(d))
+print("List:", e, "Class:", type(e))

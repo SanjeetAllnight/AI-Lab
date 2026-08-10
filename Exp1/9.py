@@ -1,55 +1,76 @@
-print("List Operations")
-numbers_list = [40, 10, 30, 20]
-print("Original list:", numbers_list)
-numbers_list.append(50)
-print("After append:", numbers_list)
-numbers_list.insert(2, 25)
-print("After insert:", numbers_list)
-numbers_list.remove(10)
-print("After remove:", numbers_list)
-popped_item = numbers_list.pop()
-print("Popped item:", popped_item)
-print("After pop:", numbers_list)
-numbers_list.sort()
-print("After sort:", numbers_list)
-numbers_list.reverse()
-print("After reverse:", numbers_list)
-print("First element:", numbers_list[0])
-print("List slicing:", numbers_list[1:3])
-print("Length of list:", len(numbers_list))
-print("Is 30 present in list?", 30 in numbers_list)
+def listOp():
+    l=list(map(int,input("Enter list elements: ").split()))
+    while True:
+        print("\n1.Display\n2.Add\n3.Remove\n4.Sort\n5.Reverse\n6.Length\n7.Exit")
+        ch=int(input("Enter choice: "))
+        if ch==1:
+            print(l)
+        elif ch==2:
+            l.append(int(input("Enter element: ")))
+        elif ch==3:
+            l.remove(int(input("Enter element: ")))
+        elif ch==4:
+            l.sort()
+        elif ch==5:
+            l.reverse()
+        elif ch==6:
+            print("Length:",len(l))
+        elif ch==7:
+            break
+        else:
+            print("Invalid")
+def tupleOp():
+    t=tuple(map(int,input("Enter tuple elements: ").split()))
+    while True:
+        print("\n1.Display\n2.Count\n3.Index\n4.Length\n5.Maximum\n6.Minimum\n7.Exit")
+        ch=int(input("Enter choice: "))
+        if ch==1:
+            print(t)
+        elif ch==2:
+            print("Count:",t.count(int(input("Enter element: "))))
+        elif ch==3:
+            print("Index:",t.index(int(input("Enter element: "))))
+        elif ch==4:
+            print("Length:",len(t))
+        elif ch==5:
+            print("Maximum:",max(t))
+        elif ch==6:
+            print("Minimum:",min(t))
+        elif ch==7:
+            break
+        else:
+            print("Invalid choice")
 
-print("\nTuple Operations")
-numbers_tuple = (10, 20, 30, 20, 40)
-print("Original tuple:", numbers_tuple)
-print("First element:", numbers_tuple[0])
-print("Tuple slicing:", numbers_tuple[1:4])
-print("Length of tuple:", len(numbers_tuple))
-print("Count of 20:", numbers_tuple.count(20))
-print("Index of 30:", numbers_tuple.index(30))
-print("Is 40 present in tuple?", 40 in numbers_tuple)
-new_tuple = numbers_tuple + (50, 60)
-print("After concatenation:", new_tuple)
-repeated_tuple = numbers_tuple * 2
-print("After repetition:", repeated_tuple)
-
-print("\nSet Operations")
-
-set_a = {10, 20, 30, 40}
-set_b = {30, 40, 50, 60}
-print("Set A:", set_a)
-print("Set B:", set_b)
-set_a.add(70)
-print("After add in Set A:", set_a)
-set_a.update([80, 90])
-print("After update in Set A:", set_a)
-set_a.remove(10)
-print("After remove from Set A:", set_a)
-set_a.discard(100)
-print("After discard from Set A:", set_a)
-print("Union:", set_a.union(set_b))
-print("Intersection:", set_a.intersection(set_b))
-print("Difference:", set_a.difference(set_b))
-print("Symmetric difference:", set_a.symmetric_difference(set_b))
-print("Is 30 present in Set A?", 30 in set_a)
-print("Length of Set A:", len(set_a))
+def setOp():
+    s=set(map(int,input("Enter set elements: ").split()))
+    while True:
+        print("\n1.Display\n2.Add\n3.Remove\n4.Length\n5.Exit")
+        ch=int(input("Enter choice: "))
+        if ch==1:
+            print(s)
+        elif ch==2:
+            s.add(int(input("Enter element: ")))
+        elif ch==3:
+            s.remove(int(input("Enter element: ")))
+        elif ch==4:
+            print("Length:",len(s))
+        elif ch==5:
+            break
+        else:
+            print("Invalid")
+while True:
+    print("1.List")
+    print("2.Tuple")
+    print("3.Set")
+    print("4.Exit")
+    ch = int(input("Enter choice: "))
+    if ch == 1:
+        listOp()
+    elif ch == 2:
+        tupleOp()
+    elif ch == 3:
+        setOp()
+    elif ch == 4:
+        break
+    else:
+        print("Invalid")
