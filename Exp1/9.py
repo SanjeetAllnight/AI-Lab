@@ -22,25 +22,22 @@ def listOp():
 def tupleOp():
     t=tuple(map(int,input("Enter tuple elements: ").split()))
     while True:
-        print("\n1.Display\n2.Count\n3.Index\n4.Length\n5.Maximum\n6.Minimum\n7.Exit")
+        print("\n1.Display\n2.Index\n3.Length\n4.Maximum\n5.Minimum\n6.Exit")
         ch=int(input("Enter choice: "))
         if ch==1:
             print(t)
         elif ch==2:
-            print("Count:",t.count(int(input("Enter element: "))))
-        elif ch==3:
             print("Index:",t.index(int(input("Enter element: "))))
-        elif ch==4:
+        elif ch==3:
             print("Length:",len(t))
-        elif ch==5:
+        elif ch==4:
             print("Maximum:",max(t))
-        elif ch==6:
+        elif ch==5:
             print("Minimum:",min(t))
-        elif ch==7:
+        elif ch==6:
             break
         else:
             print("Invalid choice")
-
 def setOp():
     s=set(map(int,input("Enter set elements: ").split()))
     while True:
