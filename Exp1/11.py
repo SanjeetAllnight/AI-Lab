@@ -49,7 +49,6 @@ def card(sem):
     ax.text(0.55, 0.04, f"SGPA:  {round(sg, 2)}", fontsize=10, fontweight="bold", transform=ax.transAxes)
     ax.text(0.78, 0.04, f"Status:  {st}", fontsize=10, fontweight="bold", transform=ax.transAxes)
     p.tight_layout()
-    p.savefig(f"semester{sem}.png", dpi=200, bbox_inches="tight")
     p.show()
 card(3)
 card(4)
